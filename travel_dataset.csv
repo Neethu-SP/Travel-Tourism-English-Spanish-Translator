@@ -1,0 +1,146 @@
+category,english,spanish
+airport,Where is the airport?,¿Dónde está el aeropuerto?
+airport,Where is the check-in counter?,¿Dónde está el mostrador de facturación?
+airport,Where is the baggage claim?,¿Dónde está la zona de recogida de equipaje?
+airport,Where is the departure gate?,¿Dónde está la puerta de embarque?
+airport,Where is the security check?,¿Dónde está el control de seguridad?
+airport,What time is my flight?,¿A qué hora es mi vuelo?
+airport,When does boarding start?,¿Cuándo comienza el embarque?
+airport,I lost my passport.,He perdido mi pasaporte.
+airport,I lost my luggage.,He perdido mi equipaje.
+airport,My flight has been delayed.,Mi vuelo se ha retrasado.
+airport,My flight has been cancelled.,Mi vuelo ha sido cancelado.
+airport,I missed my flight.,He perdido mi vuelo.
+airport,I need help.,Necesito ayuda.
+airport,Where can I collect my baggage?,¿Dónde puedo recoger mi equipaje?
+airport,Where can I check in?,¿Dónde puedo facturar?
+airport,How many bags can I check in?,¿Cuántas maletas puedo facturar?
+airport,Where is the departure area?,¿Dónde está la zona de salidas?
+airport,Where is the arrivals area?,¿Dónde está la zona de llegadas?
+airport,Is the flight on time?,¿El vuelo está a tiempo?
+airport,What is the flight number?,¿Cuál es el número de vuelo?
+hotel,I want to book a room.,Quiero reservar una habitación.
+hotel,I have a reservation.,Tengo una reserva.
+hotel,I need a room for two nights.,Necesito una habitación para dos noches.
+hotel,Do you have a room available?,¿Tiene una habitación disponible?
+hotel,How much is the room?,¿Cuánto cuesta la habitación?
+hotel,Is breakfast included?,¿Está incluido el desayuno?
+hotel,What time is check-in?,¿A qué hora es el registro de entrada?
+hotel,What time is check-out?,¿A qué hora es el registro de salida?
+hotel,Where is my room?,¿Dónde está mi habitación?
+hotel,Is Wi-Fi available?,¿Hay Wi-Fi disponible?
+hotel,I need an extra towel.,Necesito una toalla adicional.
+hotel,The air conditioner is not working.,El aire acondicionado no funciona.
+hotel,I lost my room key.,He perdido la llave de mi habitación.
+hotel,Can I cancel my reservation?,¿Puedo cancelar mi reserva?
+hotel,Can I get a wake-up call?,¿Puedo solicitar una llamada de despertador?
+hotel,Is there a restaurant in the hotel?,¿Hay un restaurante en el hotel?
+hotel,Where is the elevator?,¿Dónde está el ascensor?
+hotel,Can I leave my luggage here?,¿Puedo dejar mi equipaje aquí?
+hotel,What time is breakfast?,¿A qué hora es el desayuno?
+hotel,Can I change my room?,¿Puedo cambiar de habitación?
+transport,Where is the bus station?,¿Dónde está la estación de autobuses?
+transport,Where is the train station?,¿Dónde está la estación de tren?
+transport,Where can I get a taxi?,¿Dónde puedo tomar un taxi?
+transport,How much is the taxi?,¿Cuánto cuesta el taxi?
+transport,How long does the journey take?,¿Cuánto dura el viaje?
+transport,What time does the train leave?,¿A qué hora sale el tren?
+transport,What time does the bus arrive?,¿A qué hora llega el autobús?
+transport,Where can I buy a ticket?,¿Dónde puedo comprar un billete?
+transport,Is this the train to Madrid?,¿Es este el tren a Madrid?
+transport,I want to rent a car.,Quiero alquilar un coche.
+transport,Where can I return the car?,¿Dónde puedo devolver el coche?
+transport,Is this bus going to the city center?,¿Este autobús va al centro de la ciudad?
+transport,How much is a train ticket?,¿Cuánto cuesta un billete de tren?
+transport,How much is a bus ticket?,¿Cuánto cuesta un billete de autobús?
+transport,Where can I rent a bicycle?,¿Dónde puedo alquilar una bicicleta?
+transport,Is there a taxi nearby?,¿Hay un taxi cerca?
+transport,Where is the nearest bus stop?,¿Dónde está la parada de autobús más cercana?
+transport,Where is the nearest train station?,¿Dónde está la estación de tren más cercana?
+transport,Does this train stop at Madrid?,¿Este tren para en Madrid?
+transport,Do I need to change trains?,¿Necesito cambiar de tren?
+directions,Where is the museum?,¿Dónde está el museo?
+directions,How can I get to the city center?,¿Cómo puedo llegar al centro de la ciudad?
+directions,Is it far from here?,¿Está lejos de aquí?
+directions,Can I walk there?,¿Puedo ir caminando?
+directions,How long does it take?,¿Cuánto tiempo se tarda?
+directions,Turn left.,Gire a la izquierda.
+directions,Turn right.,Gire a la derecha.
+directions,Go straight.,Siga recto.
+directions,Is there a tourist information center nearby?,¿Hay una oficina de información turística cerca?
+directions,What places should I visit?,¿Qué lugares debería visitar?
+directions,Where is the city center?,¿Dónde está el centro de la ciudad?
+directions,Where is the nearest pharmacy?,¿Dónde está la farmacia más cercana?
+directions,Where is the nearest hospital?,¿Dónde está el hospital más cercano?
+directions,How do I get to the beach?,¿Cómo llego a la playa?
+directions,How do I get to the hotel?,¿Cómo llego al hotel?
+directions,Is there a museum nearby?,¿Hay un museo cerca?
+directions,Can you show me on the map?,¿Puede mostrarme en el mapa?
+directions,Which way is the train station?,¿Por dónde se va a la estación de tren?
+directions,Is this the right way?,¿Es este el camino correcto?
+restaurant,Can I see the menu?,¿Puedo ver el menú?
+restaurant,I would like a table for two.,Quisiera una mesa para dos.
+restaurant,Do you have vegetarian food?,¿Tienen comida vegetariana?
+restaurant,Is this dish spicy?,¿Es picante este plato?
+restaurant,Does this contain meat?,¿Esto contiene carne?
+restaurant,Does this contain nuts?,¿Esto contiene frutos secos?
+restaurant,I would like some water.,Quisiera agua.
+restaurant,What do you recommend?,¿Qué recomienda?
+restaurant,How much does this cost?,¿Cuánto cuesta esto?
+restaurant,Can I have the bill?,¿Me puede traer la cuenta?
+restaurant,Can I pay by card?,¿Puedo pagar con tarjeta?
+restaurant,I would like to order this.,Quisiera pedir esto.
+restaurant,Do you have vegetarian options?,¿Tienen opciones vegetarianas?
+restaurant,Is this dish available?,¿Está disponible este plato?
+restaurant,I would like a coffee.,Quisiera un café.
+restaurant,I would like a glass of water.,Quisiera un vaso de agua.
+restaurant,Do you have a table available?,¿Tienen una mesa disponible?
+restaurant,Can I have the menu in English?,¿Puedo tener el menú en inglés?
+restaurant,Is service included?,¿Está incluido el servicio?
+restaurant,I have a food allergy.,Tengo una alergia alimentaria.
+booking,I want to book a ticket.,Quiero reservar un billete.
+booking,I want to book a hotel.,Quiero reservar un hotel.
+booking,Can I book a room online?,¿Puedo reservar una habitación en línea?
+booking,Can I change my booking?,¿Puedo cambiar mi reserva?
+booking,Can I cancel my booking?,¿Puedo cancelar mi reserva?
+booking,Is there a discount?,¿Hay algún descuento?
+booking,How much does the ticket cost?,¿Cuánto cuesta el billete?
+booking,Is the ticket refundable?,¿El billete es reembolsable?
+booking,Do I need a passport?,¿Necesito un pasaporte?
+booking,What documents do I need?,¿Qué documentos necesito?
+restaurant,I would like a vegetarian meal.,Quisiera una comida vegetariana.
+restaurant,I want to book a table for 2 people.,Quiero reservar una mesa para dos personas.
+restaurant,Can I see the menu please?,¿Puedo ver el menú por favor?
+restaurant,Can I have some water?,¿Me puede dar agua?
+restaurant,Could I have some water please?,¿Me podría dar agua por favor?
+restaurant,Please give me water.,Por favor deme agua.
+restaurant,I am allergic to nuts.,Soy alérgico a los frutos secos.
+restaurant,Can I have a glass of water?,¿Me puede traer un vaso de agua?
+restaurant,Could you bring me the bill please?,¿Podría traerme la cuenta por favor?
+transport,I need a taxi.,Necesito un taxi.
+transport,Where can I catch a bus?,¿Dónde puedo tomar un autobús?
+transport,How much does a taxi cost?,¿Cuánto cuesta un taxi?
+transport,I want to go to the train station.,Quiero ir a la estación de tren.
+transport,Can you call a taxi for me?,¿Puede llamarme un taxi?
+transport,Could you tell me where the bus stop is?,¿Podría decirme dónde está la parada de autobús?
+hotel,Do you have a single room?,¿Tiene una habitación individual?
+hotel,Can I check in early?,¿Puedo registrarme temprano?
+hotel,I would like to book a hotel room.,Me gustaría reservar una habitación de hotel.
+hotel,Is breakfast included in the price?,¿Está incluido el desayuno en el precio?
+hotel,I want to book a hotel room.,Quiero reservar una habitación de hotel.
+hotel,Could you help me book a hotel room?,¿Podría ayudarme a reservar una habitación de hotel?
+hotel,I would like to reserve a hotel room.,Me gustaría reservar una habitación de hotel.
+emergency,Please help me.,Por favor ayúdeme.
+emergency,I need a doctor.,Necesito un médico.
+restaurant,Is there a restaurant nearby?,¿Hay un restaurante cerca?
+directions,How far is the airport from here?,¿A qué distancia está el aeropuerto de aquí?
+hotel,I need to change my hotel reservation.,Necesito cambiar mi reserva de hotel.
+hotel,I need to change my reservation.,Necesito cambiar mi reserva.
+restaurant,Can you recommend a good restaurant?,¿Puede recomendarme un buen restaurante?
+restaurant,Could you recommend a good restaurant?,¿Podría recomendarme un buen restaurante?
+travel_services,Where can I exchange money?,¿Dónde puedo cambiar dinero?
+travel_services,Where can I exchange currency?,¿Dónde puedo cambiar divisas?
+airport,My luggage is missing.,Mi equipaje ha desaparecido.
+airport,I cannot find my luggage.,No encuentro mi equipaje.
+tourism,I would like to book a guided tour.,Me gustaría reservar una visita guiada.
+tourism,I want to book a guided tour.,Quiero reservar una visita guiada.
